@@ -1,0 +1,10 @@
+TINDER/
+├── SwipeX/
+│   ├── .vite/           ← Should be here
+│   ├── dist/
+│   ├── node_modules/
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.ts
+└── .vite/               ← Currently here (wrong!)
